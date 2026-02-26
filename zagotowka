@@ -1,0 +1,459 @@
+<!--  ż -->
+<!-- &nbsp;  probel -->
+
+<!-- pole dla wpisania -->
+
+<div class="question-set" id="set2">
+    <div class="dialog italic pText">
+        <div class="colors">
+            <p class="p18">- zielona, ale też niebieska jak woda i żółta jak słonce. => <span class="blue">lato</span>
+            </p>
+        </div>
+        <div class="colors">
+            <p class="p18">- bardzo zielona, ale też różowa, żółta, biała jak kwiaty. => <input type="text" data-answer="" class="line_1"></p>
+        </div>
+    </div>
+</div>
+<div class="flex">
+    <button onclick="checkAnswers('set6')">Sprawdź</button>
+    <div class="hint2-container" onclick="toggleHint2(this)">
+        <div class="hint2-header"></div>
+        <div class="hint2-content">
+            <div class="image" style="width: 60%;">
+                <img src="https://1drv.ms/i/s!Av5Voug-ar1TgogurNNojqrKXJANmw?embed=1&width=1238&height=502" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- tłumaczenie-->
+ <!--  -->
+
+<div class="hint2-container" onclick="toggleHint2(this)">
+    <div class="hint2-header italic fiolet">tłumaczenie</div>
+    <div class="hint2-content">
+        <div class="image" style="width: 45%;">
+            <img src="https://1drv.ms/i/s!Av5Voug-ar1TgolE8XdjdoPPriku_Q?embed=1&width=1220&height=742"
+                alt="tlumacz9">
+        </div>
+    </div>
+</div>
+<!--  -->
+
+<p class="slowa p22"> 
+    <span class="coral">za</span> | 
+    <span class="coral">po</span> | 
+    <span class="coral">do</span> |
+    <span class="coral">wpół</span>
+</p>
+
+
+<!-- -------------------------------------------------------- -->
+<!-- RADIO -->
+
+<div>
+    <div id="task617">
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <label><input type="radio" name="question1" value="1"> Zapraszam cię na moje
+                        dwudzieste urodziny, które odbędą się 14 lipca o godzinie 20.00 u mnie w domu.
+                        Będziesz?</label>
+                    <label><input type="radio" name="question1" value="2"> Zapraszam cię na moje
+                        dwudzieste urodziny, które odbędą się 15 lipca o godzinie 20.00 u mnie w domu.
+                        Będziesz?</label>
+                    <label><input type="radio" name="question1" value="3"> Zapraszam cię na moje
+                        dwudzieste pierwsze urodziny, które odbędą się o godzinie 20.30 u mnie w domu.
+                        Będziesz?</label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button onclick="checkRadio('task617')">Chek</button>
+</div>
+<!-- Radio prawda/falsz -->
+<div>
+    <div id="task1016">
+        <div class="task">
+            <div class="options">
+                <div class="textRadio">
+                    <p class="p20">1. Na zdjęciu są laureaci konkursu.</p>
+                </div>
+                <div class="boxRadio">
+                    <label><input type="radio" name="question1" value="1"> Prawda</label>
+                    <label><input type="radio" name="question1" value="2"> Falsz</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="textRadio">
+                   <p class="p20">2. Udział w konkursie brało dwóch chłopców i jedna dziewczynka.</p> 
+                </div>
+                <div class="boxRadio">
+                    <label><input type="radio" name="question2" value="1"> Prawda</label>
+                    <label><input type="radio" name="question2" value="2"> Falsz</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="textRadio">
+                    <p class="p20">3. Wszystkie dzieci zdobyły nagrody.</p>
+                </div>
+                <div class="boxRadio">
+                    <label><input type="radio" name="question3" value="1"> Prawda</label>
+                    <label><input type="radio" name="question3" value="2"> Falsz</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="textRadio">
+                    <p class="p20">4. Pierwsze miejsce zajęła dziewczynka w niebieskiej sukience.</p>
+                </div>
+                <div class="boxRadio">
+                    <label><input type="radio" name="question4" value="1"> Prawda</label>
+                    <label><input type="radio" name="question4" value="2"> Falsz</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="textRadio">
+                     <p class="p20">5. Trzecie miejsce zajął chłopiec.</p>
+                </div>
+               
+                <div class="boxRadio">
+                    <label><input type="radio" name="question5" value="1"> Prawda</label>
+                    <label><input type="radio" name="question5" value="2"> Falsz</label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button onclick="checkRadio('task1016')">Chek</button>
+</div>
+<!--  -->
+<!-- Radio z 3 woprosów -->
+
+<div>
+    <div id="task1617">
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <div class="textRadio">
+                        <p class="p20">1. Dominika, kiedy jest przygnębiona …</p>
+                    </div>
+                    <label><input type="radio" name="question1" value="1"> je lody</label>
+                    <label><input type="radio" name="question1" value="2"> je czekoladę</label>
+                    <label><input type="radio" name="question1" value="3"> robi czekoladę</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <div class="textRadio">
+                        <p class="p20">2. Jej siostrę …
+                        </p>
+                    </div>
+                    <label><input type="radio" name="question2" value="1"> uspokaja muzyka</label>
+                    <label><input type="radio" name="question2" value="2"> uspokajają słodyczez</label>
+                    <label><input type="radio" name="question2" value="3"> relaksuje jedzenie</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <div class="textRadio">
+                        <p class="p20">3. Ewa czasami …
+                        </p>
+                    </div>
+                    <label><input type="radio" name="question3" value="1"> chodzi na basen</label>
+                    <label><input type="radio" name="question3" value="2"> chodzi na spacery i
+                        siłownię</label>
+                    <label><input type="radio" name="question3" value="3"> chodzi z psem do lasu</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <div class="textRadio">
+                        <p class="p20">4. Przyjaciółce Dominiki …
+                        </p>
+                    </div>
+                    <label><input type="radio" name="question4" value="1"> rzadko jest smutno</label>
+                    <label><input type="radio" name="question4" value="2"> nigdy nie jest smutno</label>
+                    <label><input type="radio" name="question4" value="3"> często jest smutno</label>
+                </div>
+            </div>
+        </div>
+        <div class="task">
+            <div class="options">
+                <div class="flexColumn">
+                    <div class="textRadio">
+                        <p class="p20">5. Zdaniem Karoliny… to najlepsze lekarstwo na zmartwienia.
+                        </p>
+                    </div>
+                    <label><input type="radio" name="question5" value="1"> jedzenie</label>
+                    <label><input type="radio" name="question5" value="2"> sport</label>
+                    <label><input type="radio" name="question5" value="3"> sen</label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button onclick="checkRadio('task1617')">Chek</button>
+</div>
+
+
+<!-- выпадающий список -->
+<form id="quiz-form-12" class="marginLeft">
+    <ol>
+        <li style="margin-top: 2%;">
+            Zwykle wstaję o wpół do siódmej –
+            <select name="q1">
+                <option value="">-- Select --</option>
+                <option value="correct">6:30</option>
+                <option value="incorrect">7:30</option>
+                <option value="incorrect">8:30</option>
+            </select>
+        </li>
+        <li style="margin-top: 7px">
+            Oni jedzą śniadanie za piętnaście ósma –
+            <select name="q3">
+                <option value="">-- Select --</option>
+                <option value="incorrect">7:15</option>
+                <option value="correct">7:45</option>
+                <option value="incorrect">8:45</option>
+            </select>
+        </li>
+        <li style="margin-top: 7px">
+            Moja mama wychodzi z domu dziesięć po siódmej –
+            <select name="q3">
+                <option value="">-- Select --</option>
+                <option value="correct">7:10</option>
+                <option value="incorrect">7:50</option>
+                <option value="incorrect">8:10</option>
+            </select>
+        </li>
+        <li style="margin-top: 7px">
+            Wykład zaczyna się o wpół do dziewiątej –
+            <select name="q3">
+                <option value="">-- Select --</option>
+                <option value="incorrect">9:30</option>
+                <option value="incorrect">21:30</option>
+                <option value="correct">8:30</option>
+            </select>
+        </li>
+        <li style="margin-top: 7px">
+            Oni jedzą obiad za piętnaście czwarta –
+            <select name="q3">
+                <option value="">-- Select --</option>
+                <option value="incorrect">16:45</option>
+                <option value="correct">15:45</option>
+                <option value="incorrect">14:45</option>
+            </select>
+        </li>
+        <li style="margin-top: 7px">
+            Irina ma kurs tańca w piątek piętnaście po szóstej –
+            <select name="q3">
+                <option value="">-- Select --</option>
+                <option value="incorrect">18:50</option>
+                <option value="incorrect">16:15</option>
+                <option value="correct">18:15</option>
+            </select>
+        </li>
+    </ol>
+
+    <div class="flex">
+        <button type="button" onclick="checkAnswersForm('quiz-form-12')">Sprawdź</button>
+        <div class="hint2-container" onclick="toggleHint2(this)">
+            <div class="hint2-header"></div>
+            <div class="hint2-content">
+                <div class="image" style="width: 40%;">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+<!-- CHECKBOX  -->
+<div id="task506E3">
+    <div class="task italic p20">
+        <div>1. Kraj:</div>
+        <div class="p18"><input type="checkbox" name="question1" value="1">Czechy i Szwecja
+        </div>
+        <div class="p18"><input type="checkbox" name="question1" value="2">Polska i
+            Szwecja</label></div>
+        <div class="p18"><input type="checkbox" name="question1" value="3">Polska i
+            Czechy</label></div>
+    </div>
+    <div class="task italic p20">
+        <div>2. Język:</div>
+        <div class="p18"><input type="checkbox" name="question2" value="1">czeski i szwedzki
+        </div>
+        <div class="p18"><input type="checkbox" name="question2" value="2">polski i szwedzki</label></div>
+        <div class="p18"><input type="checkbox" name="question2" value="3">polski i czeski
+            </label></div>
+    </div>
+</div>
+<button onclick="checkCheckbox('task1')">Chek</button>
+
+
+
+----------- Glagol-----------
+<div class="question-set" id="set3">
+    <div class="dialog italic ">
+        <div class="colors">
+            <p class="p22 italic ">(ja) <input type="text" data-answer="rysuję" class="line_2"></p>
+        </div>
+        <div class="colors">
+            <p class="p22">(ty) <input type="text" data-answer="rysujesz" class="line_2">
+            </p>
+        </div>
+        <div class="colors">
+            <p class="p22"> (on/ ona/ ono) <input type="text" data-answer="rysuje" class="line_2">
+            </p>
+        </div>
+        <div class="colors">
+            <p class="p22"> (my) <input type="text" data-answer="rysujemy" class="line_2">
+            </p>
+        </div>
+        <div class="colors">
+            <p class="p22"> (wy) <span class="blue">rysujecie</span>
+            </p>
+        </div>
+        <div class="colors">
+            <p class="p22"> (oni/ one) <input type="text" data-answer="rysują" class="line_2"></p>
+        </div>
+    </div>
+    <button onclick="checkAnswers('set3')">Check</button>
+    <button onclick="toggleHints('hints3')">Wskazówka</button>
+    <div id="hints3" style="display: none;">
+        <p>ja => rysuję
+        </p>
+        <p>ty => rysujesz</p>
+        <p>on/ona/ono => rysuje</p>
+        <p>my => rysujemy</p>
+        <p>wy => rysujecie</p>
+        <p>oni/one => rysują</p>
+    </div>
+</div>
+
+<!-- SLOWA -->
+<p class="slowa"><span class="coral">regularnie</span> | <span class="coral">w ten piątek</span> | <span
+        class="coral">codziennie</span> | <span class="coral">teraz </span> | <span class="coral">w tę
+        sobotę</span> | <span class="coral">rzadko</span> | <span class="coral">za chwilę</span> | <span
+        class="coral">czasem</span> | <span class="coral">nigdy</span> | <span class="coral">jutro</span> |
+    <span class="coral">zaraz</span> | <span class="coral">często</span> | <span class="coral">dzisiaj</span> | <span
+        class="coral">zwykle</span> | <span class="coral">zawsze</span>
+</p>
+
+
+<!-- выбор правильной кнопки -->
+<div>
+    <div id="question-1" class="button-container">
+        <button onclick="selectAnswer('question-1', this)" class="answerBtn" data-correct="true">8:45</button>
+        <button onclick="selectAnswer('question-1', this)" class="answerBtn" data-correct="false">9:45</button>
+    </div>
+
+    <div id="question-2" class="button-container">
+        <button onclick="selectAnswer('question-2', this)" class="answerBtn" data-correct="false">9:30</button>
+        <button onclick="selectAnswer('question-2', this)" class="answerBtn" data-correct="true">11:30</button>
+    </div>
+
+    <div class="flex">
+        <button onclick="checkAllAnswersBtn()">Проверить ответы</button>
+        <div class="hint2-container" onclick="toggleHint2(this)">
+            <div class="hint2-header"></div>
+            <div class="hint2-content">
+                <div class="text">
+                    <p>8:45 <br>11:30 <br>6:05 <br>1:30 <br>5:40 <br>4:20</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- выбор несколько чисел -->
+
+    <div id="quiz-form-26" style="margin-left: 10%;">
+        <div class="questions">
+            <div class="question" data-correct="0,6,7,8,">
+                <div class="flexColumn italic">
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="0" /> butelka mleka
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="1" /> butelki oleju
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="2" /> butelka wody
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="3" /> butelka lemoniady
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="4" /> puszka orzeszków
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="5" /> 2 puszki coli
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="6" /> puszka kukurydzy
+                    </label>
+                    <label class="p18">
+                        <input type="checkbox" name="q1" value="7" /> puszka fasoli
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex">
+        <button class="checkAnswers" onclick="checkAnswersLabel('quiz-form-16')">Chek</button>
+        <div class="hint2-container" onclick="toggleHint2(this)">
+            <div class="hint2-header"></div>
+            <div class="hint2-content">
+                <div class="image" style="width: 20%;">
+                    <img src="https://1drv.ms/i/s!Av5Voug-ar1Tgodt3obRW5nO0SyCsQ?embed=1&width=476&height=914"
+                        alt="otwet02_6">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- div text -->
+    <div class="text">
+        <div class="text">
+            <p class="em">Przykłady:</p>
+            <p class="p18" style="line-height: 1.4;">
+                Jestem cenionym specjalistą do spraw marketingu.
+                Jestem konsultantką do spraw ubezpieczeń komunikacyjnych.
+                Mamy nową asystentkę do spraw rekrutacji.
+                Chciałabym skontaktować się z doradcą do spraw inwestycji finansowych.
+                Szukamy eksperta ds. bezpieczeństwa i higieny pracy, czyli BHP.
+            </p>
+            <audio
+                src="http://www.polskijazyk.pl/files/(wl2YhKjUcGJc65tVnmyd11htirKSXs2EZp5xm1uqnJaee2eNZlRc4ZtWn71nnG1sQ9qSUNB7Y5ibY1elz1SSt52eWG2e)/userfiles/kursy/lektorzy_b1/l16/b1-l16-e16-n1.mp3"
+                controls></audio>
+            <div class="hint2-container" onclick="toggleHint2(this)">
+                <div class="hint2-header italic fiolet">tłumaczenie</div>
+                <div class="hint2-content">
+                    <div class="pText" >
+                        <p class="p16">
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- КЛИК НА СЛОВО - МОДАЛКА КАРТИНКИ -->
+     <div id="modal" class="modal">
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <span class="open-modal" data-img="../../imagesPrzypadki/biernik_l_p.png"></span>
